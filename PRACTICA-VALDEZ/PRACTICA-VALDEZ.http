@@ -1,0 +1,6 @@
+@PRACTICA_VALDEZ_HostAddress = http://localhost:5296
+
+GET {{PRACTICA_VALDEZ_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
